@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--=========== FONT AWESOME========= -->
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <!--=========== Bootstrap========= -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <!--===========  Mainstylesheet ========= -->
+    <link rel="stylesheet" href="./css/style.css" />
+    <!--===========  MediaQuerystylesheet ========= -->
+    <link rel="stylesheet" href="./css/media.css" />
+</head>
+<body class="">
+    <section class="Bookmark  text-align-center justify-content-center ">
+        <div class="container w-75 my-5">
+             <div class="xx d-flex text-align-center justify-content-center">
+         <h1 class="py-5">Smart Login System</h1>
+         </div>
+       
+        <div class="mb-3 ">
+  <input type="text" class="formcontrol p-2 text-white " id="usernameInput" placeholder="Enter Your Name" >
+  <p id="usernameAlert" class="d-none text-danger">include at least 3 letters starting with capital, second name is optional</p>
+</div>
+<div class="mb-3">
+  <input type="email" class="formcontrol p-2 " id="useremailInput" placeholder="Enter Your Email">
+  <p id="userEmailAlert" class="d-none text-danger">name@example.com</p>
+</div>
+<div>
+    <input type="password" class="formcontrol p-2 " id="userpasswordInput" placeholder="Enter Your Password">
+    <p id="userPasswordAlert" class="d-none text-danger m-0">you must strenth your password, from 5 to 15 characters</p>
+</div>
+<p class="text-success d-none " id="successmsg">success</p>
+<p class="text-danger mb-0 d-none" id="existmsg">This account is already exist</p>
+<p class="text-danger mb-0 d-none" id="failedmsg">Sign Up failed</p>
+<div class="x d-flex text-align-center justify-content-center py-3 ">
+<button type="button" onclick="signup()"  class="rounded px-5 py-2 w-100 btn btn-outline-info ">Sign Up</button>
+</div>
+
+<p class="d-flex text-align-center justify-content-center text-white py-3">Don't have an account? <a class=" text-white text-decoration-none" id="Signin" href="index.html">Sign in</a></p>
+        </div>
+    </section>
+
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="./js/index.js"></script>
+</body>
+</html>
